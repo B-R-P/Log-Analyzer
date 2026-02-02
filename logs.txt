@@ -1,0 +1,27 @@
+2026-01-21T10:00:01Z | INFO  | Application started
+2026-01-21T10:00:05Z | INFO  | Loading configuration
+2026-01-21T10:00:10Z | WARN  | Config file missing optional field
+2026-01-21T10:01:02Z | INFO  | Connecting to database
+2026-01-21T10:01:10Z | ERROR | Database connection failed
+2026-01-21T10:01:15Z | ERROR | Database connection failed
+2026-01-21T10:01:20Z | INFO  | Retrying database connection
+2026-01-21T10:01:45Z | ERROR | Database connection failed
+2026-01-21T10:02:05Z | WARN  | Slow response from database
+2026-01-21T10:02:30Z | INFO  | Database connection established
+2026-01-21T10:03:00Z | INFO  | Processing user request
+2026-01-21T10:03:12Z | ERROR | Timeout while processing request
+2026-01-21T10:03:45Z | ERROR | Timeout while processing request
+2026-01-21T10:04:10Z | INFO  | Request completed successfully
+2026-01-21T10:05:00Z | ERROR | Failed to write to disk
+2026-01-21T10:05:30Z | ERROR | Failed to write to disk
+2026-01-21T10:05:45Z | ERROR | Failed to write to disk
+2026-01-21T10:06:10Z | WARN  | Disk space running low
+2026-01-21T10:07:00Z | INFO  | Cleanup task started
+2026-01-21T10:07:30Z | INFO  | Cleanup task completed
+2026-01-21 10:08:30 | INFO | Spaced timestamp
+
+# Malformed / invalid lines below (should be skipped safely)
+
+2026-01-21T10:08:00Z | DEBUG | This level is not supported
+2026-01-21T10:08:15Z | ERROR
+Just some random text without delimiters
