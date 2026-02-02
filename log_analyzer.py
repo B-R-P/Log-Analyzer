@@ -38,11 +38,12 @@ def preprocess_line(line: str) -> Optional[str]:
 # Parsing & Validation
 # ============================================================
 
-def split_fields(line: str) -> Optional[Tuple[str, str, str]]:
-    parts = [p.strip() for p in line.split("|")]
+def split_fields(line: str):
+    # Split only on the first two pipes; allow pipes inside message
+    parts = [p.strip() for p in line.split("|", 2)]
     if len(parts) != 3:
         return None
-    return parts[0], parts[1], parts[2]
+    return parts
 
 def parse_timestamp(ts: str) -> Optional[datetime]:
     try:
